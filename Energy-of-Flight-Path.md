@@ -13,11 +13,5 @@ As we hope to maximize the flight that we are able to achieve on a single batter
 8. Using experimental thrust vs power curve, power consumption calculated as a function of time
 9. Power integrated over flight time interval to yield total energy
 
-![Spline](https://github.com/siekmanj/2d-path-planning/blob/master/Matlab%20Trajectory%20Generation/Images/Trajectory%20Planning%20Images/Spline.png?raw=true)
-
-
-
-
-
 
 
