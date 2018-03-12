@@ -20,7 +20,7 @@ Input:
    * `vmax`: This is an array of the maximum velocities the drone can fly at
     based on turning at each point
 
-##Idea
+## Idea
 Find vmax at each point such that the max thrust that the drone can supply is sufficient to provide the centripetal accelleration.<br />
 
 It is assumed that there is no motion in the z axis which means that the the max horizontal thrust is defined as:<br /><br />
