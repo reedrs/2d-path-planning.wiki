@@ -29,5 +29,7 @@ Then, using the equations for centripetal force, the maximum velocity that the c
 ![centripetal Force](http://latex.codecogs.com/gif.latex?F_%7Bc%7D%20%3D%20%5Cfrac%7Bmv%5E%7B2%7D%7D%7Br%7D)<br />
 ![vmax equation](http://latex.codecogs.com/gif.latex?v_%7Bmax%7D%20%3D%20%5Csqrt%7B%5Cfrac%7BF_%7Bhorizmax%7Dr_%7Bcurve%7D%7D%7Bm%7D%7D)
 <br />
-An example of the vmax profile as a function of the arc length is given below:
+An example of the vmax profile as a function of the arc length is given below with m/s on the y axis, and m on the x axis:
 ![vmax graph](https://github.com/siekmanj/2d-path-planning/blob/master/Matlab%20Trajectory%20Generation/Images/Trajectory%20Planning%20Images/MaxCurveVelocity.png?raw=true)
+<br />
+Note: These are test variables and don't necessarily correspond to a specific flight configuration
