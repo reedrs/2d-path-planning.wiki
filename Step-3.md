@@ -16,6 +16,6 @@ Input:
       * cd: Coefficient of drag for copter
       * refarea: Drag reference area
 
- Output
+ Output:
     * `vmax`: This is an array of the maximum velocities the drone can fly at
     based on turning at each point
