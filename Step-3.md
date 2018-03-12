@@ -17,5 +17,5 @@ Input:
       * refarea: Drag reference area
 
  Output:
-    * `vmax`: This is an array of the maximum velocities the drone can fly at
+   * `vmax`: This is an array of the maximum velocities the drone can fly at
     based on turning at each point
