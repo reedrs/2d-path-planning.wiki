@@ -28,3 +28,6 @@ It is assumed that there is no motion in the z axis which means that the the max
 Then, using the equations for centripetal force, the maximum velocity that the craft would be able to travel and still corner at any given point is found by solving for vmax in the following equations:<br />
 ![centripetal Force](http://latex.codecogs.com/gif.latex?F_%7Bc%7D%20%3D%20%5Cfrac%7Bmv%5E%7B2%7D%7D%7Br%7D)<br />
 ![vmax equation](http://latex.codecogs.com/gif.latex?v_%7Bmax%7D%20%3D%20%5Csqrt%7B%5Cfrac%7BF_%7Bhorizmax%7Dr_%7Bcurve%7D%7D%7Bm%7D%7D)
+<br />
+An example of the vmax profile as a function of the arc length is given below:
+![vmax graph](https://github.com/siekmanj/2d-path-planning/blob/master/Matlab%20Trajectory%20Generation/Images/Trajectory%20Planning%20Images/MaxCurveVelocity.png?raw=true)
