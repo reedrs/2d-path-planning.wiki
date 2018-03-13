@@ -7,10 +7,10 @@ Step 1. Control Point interpolation to form smooth path.<br />
 Step 2. Calculate the radius of curvature as a function of arc length<br />
 Step 3. Maximum speed to allow for cornering is calculated at each point<br />
 Step 4. Backwards drag acceleration check ensures no reverse thrusting used<br />
-Step 5. Final velocity profile calculated using forward acceleration check and efficiency velocity limits<br />
+Step 5. Forward acceleration check and efficiency velocity limits<br />
 Step 6. Velocity profile parametrized as a function of time <br />
 Step 7. Using curvature and velocity at each point, thrust is calculated as a function of time<br />
-Step 8. Using experimental thrust vs power curve, power consumption calculated as a function of time<br />
+Step 8. Power consumption calculated as a function of time<br />
 Step 9. Power integrated over flight time interval to yield total energy<br />
 
 
