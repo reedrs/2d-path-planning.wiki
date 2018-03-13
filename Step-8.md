@@ -1,4 +1,6 @@
 # Get Power as a function of time
+[Home](https://github.com/siekmanj/2d-path-planning/wiki/Home)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Energy of Flight Overview](https://github.com/siekmanj/2d-path-planning/wiki/Energy-of-Flight-Path)<br/><br/>
 `function [powers] = GetPower(thrusts,powercurve,vprofile)`
 
 This calculates the power that is being used at each of the
