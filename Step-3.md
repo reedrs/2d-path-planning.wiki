@@ -1,5 +1,6 @@
 # Maximum Allowable Speed for Corners
-
+[Home](https://github.com/siekmanj/2d-path-planning/wiki/Home)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Energy of Flight Overview](https://github.com/siekmanj/2d-path-planning/wiki/Energy-of-Flight-Path)<br/><br/>
 `function [vmax] = GetMaxVelocity(radCurvature,fc)`
 
 This function will calculate the maximum velocity that the
