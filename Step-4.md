@@ -34,3 +34,6 @@ With the maximum drag force as a function of velocity, the function iterates bac
 <br />
 Here is an example of the velocity profile as a function of arc length after running the backwards acceleration check:<br />
 ![Back Acc Check picture](https://github.com/siekmanj/2d-path-planning/blob/master/Matlab%20Trajectory%20Generation/Images/Trajectory%20Planning%20Images/BackAccCheck.png?raw=true)
+<br />
+[Prev](https://github.com/siekmanj/2d-path-planning/wiki/Step-3)&nbsp;&nbsp;&nbsp;
+[Next](https://github.com/siekmanj/2d-path-planning/wiki/Step-5)
