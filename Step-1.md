@@ -29,3 +29,5 @@ Next, the arc length of the spline is calculated by using the `NumericArcLength`
 ![\mathit{L} = \int_{a}^{b}\sqrt{(\frac{dx}{ds})^{2}+(\frac{dy}{ds})^{2}}\:ds](http://latex.codecogs.com/gif.latex?%5Cmathit%7BL%7D%20%3D%20%5Cint_%7Ba%7D%5E%7Bb%7D%5Csqrt%7B%28%5Cfrac%7Bdx%7D%7Bds%7D%29%5E%7B2%7D&plus;%28%5Cfrac%7Bdy%7D%7Bds%7D%29%5E%7B2%7D%7D%5C%3Ads)
 
 Finally, `pdearcl` is used to create `numPoints` parameter values  in `r` for the original spline fit polynomial that are evenly spaced by arc length with spacing `dr`;
+
+[Next]([Next](https://github.com/siekmanj/2d-path-planning/wiki/Step-2))
