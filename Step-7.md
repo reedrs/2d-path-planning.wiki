@@ -37,3 +37,6 @@ The 2d tangential acceleration of the drone can be defined as:
 Then this operation is performed for each time segment between two time values yielding an array of length 1 shorter than the velocity profile that gives a plot similar to the following:
 <br />
 ![Thrust Profile](https://github.com/siekmanj/2d-path-planning/blob/master/Matlab%20Trajectory%20Generation/Images/Trajectory%20Planning%20Images/Thrust.png?raw=true)
+<br />
+[Prev](https://github.com/siekmanj/2d-path-planning/wiki/Step-6)&nbsp;&nbsp;&nbsp;
+[Next](https://github.com/siekmanj/2d-path-planning/wiki/Step-8)
