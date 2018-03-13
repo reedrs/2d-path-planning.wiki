@@ -15,4 +15,8 @@ Input
 
 Output
   * `powers`: An array of the same length as thrusts outlining the amount of
-  power used at each time interval
+  power used at each time interval given a specific thrust and velocity value
+
+## Idea
+This function takes in the thrusts and then retrieves how much power is being used based on the different thrust and velocity values using the `interp2` function in matlab. This data will need to be experimentally obtained. For now it is just a 1:1 ratio between thrust and power yielding a plot like below:
+![power vs time](https://github.com/siekmanj/2d-path-planning/blob/master/Matlab%20Trajectory%20Generation/Images/Trajectory%20Planning%20Images/Power.png?raw=true)
