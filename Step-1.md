@@ -30,4 +30,4 @@ Next, the arc length of the spline is calculated by using the `NumericArcLength`
 
 Finally, `pdearcl` is used to create `numPoints` parameter values  in `r` for the original spline fit polynomial that are evenly spaced by arc length with spacing `dr`;
 
-[Next]([Next](https://github.com/siekmanj/2d-path-planning/wiki/Step-2))
+[Next](https://github.com/siekmanj/2d-path-planning/wiki/Step-2)
