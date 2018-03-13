@@ -26,3 +26,6 @@ This operation is then repeated for each discrete point on the velocity profile 
 <br />
 Here is an example of the velocity profile as a function of time:<br />
 ![Velocity time profile](https://github.com/siekmanj/2d-path-planning/blob/master/Matlab%20Trajectory%20Generation/Images/Trajectory%20Planning%20Images/VelocityTime.png?raw=true)
+<br />
+[Prev](https://github.com/siekmanj/2d-path-planning/wiki/Step-5)&nbsp;&nbsp;&nbsp;
+[Next](https://github.com/siekmanj/2d-path-planning/wiki/Step-7)
