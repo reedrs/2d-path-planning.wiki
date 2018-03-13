@@ -34,3 +34,6 @@ An example of the vmax profile as a function of the arc length is given below wi
 ![vmax graph](https://github.com/siekmanj/2d-path-planning/blob/master/Matlab%20Trajectory%20Generation/Images/Trajectory%20Planning%20Images/MaxCurveVelocity.png?raw=true)
 <br />
 Note: These are test variables and don't necessarily correspond to a specific flight configuration
+<br />
+[Prev](https://github.com/siekmanj/2d-path-planning/wiki/Step-2)&nbsp;&nbsp;&nbsp;
+[Next](https://github.com/siekmanj/2d-path-planning/wiki/Step-4)
