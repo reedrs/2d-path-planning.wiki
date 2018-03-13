@@ -1,5 +1,6 @@
 # Integrate Power to find Energy
-
+[Home](https://github.com/siekmanj/2d-path-planning/wiki/Home)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Energy of Flight Overview](https://github.com/siekmanj/2d-path-planning/wiki/Energy-of-Flight-Path)<br/><br/>
 `function [energyUsed] = GetEnergy(powers,times)`
 
 This function integrates powers over times to get the total
