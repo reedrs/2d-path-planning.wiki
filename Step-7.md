@@ -1,5 +1,6 @@
 # Get Thrust as a function of time
-
+[Home](https://github.com/siekmanj/2d-path-planning/wiki/Home)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Energy of Flight Overview](https://github.com/siekmanj/2d-path-planning/wiki/Energy-of-Flight-Path)<br/><br/>
 `function [thrusts] = GetThrusts(radCurvature,vprofile,times,fc,powercurve)`
 <br />
 <br />
