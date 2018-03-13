@@ -1,4 +1,6 @@
 # Get Radius of Curvature
+[Home](https://github.com/siekmanj/2d-path-planning/wiki/Home)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Energy of Flight Overview](https://github.com/siekmanj/2d-path-planning/wiki/Energy-of-Flight-Path)<br/><br/>
 `function [radCurvature] = GetRadCurvature(pathPolys,arcParams)`<br />
 
 This function will numerically calculate the radius of
