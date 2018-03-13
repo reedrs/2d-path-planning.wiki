@@ -1,6 +1,6 @@
 # Interpolate Waypoints
 [Home](https://github.com/siekmanj/2d-path-planning/wiki/Home)<br/>
-&nbsp;[Energy of Flight Overview](https://github.com/siekmanj/2d-path-planning/wiki/Energy-of-Flight-Path)<br/><br/>
+    * [Energy of Flight Overview](https://github.com/siekmanj/2d-path-planning/wiki/Energy-of-Flight-Path)<br/><br/>
 `function [pathPolys,arcLengthParameters,dr,r] = InterpWaypoints(control_pts,numPoints)`
 
 This function will compute a spline from the given control
