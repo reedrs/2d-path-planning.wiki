@@ -13,7 +13,5 @@ As we hope to maximize the flight that we are able to achieve on a single batter
 [Step 8](https://github.com/siekmanj/2d-path-planning/wiki/Step-8). Power consumption calculated as a function of time<br />
 [Step 9](https://github.com/siekmanj/2d-path-planning/wiki/Step-9). Power integrated over flight time interval to yield total energy<br />
 
-<br />
-<br />
-## Future Development
+## Future Development<br />
 Eventually, we hope to use this function as an objective function for some type of nonlinear constrained optimization algorithm like a genetic algorithm or biogeographical based optimization algorithm to try and find a global minimum for energy used by manipulating control points between a starting and ending waypoint. This approach was tried with the fmincon solver in matlab and it was found that it got stuck very easily in local minimums. Increasing the accuracy of the trajectory planning for the drone is another area where improvement is needed.
