@@ -50,3 +50,6 @@ Finally, the next velocity value for the velocity profile is set to the minimum 
 Here is an example of the velocity profile after running the forward acceleration check.
 <br />
 ![Velocity Profile](https://github.com/siekmanj/2d-path-planning/blob/master/Matlab%20Trajectory%20Generation/Images/Trajectory%20Planning%20Images/Forward%20Acc%20Check.png?raw=true)
+<br />
+[Prev](https://github.com/siekmanj/2d-path-planning/wiki/Step-4)&nbsp;&nbsp;&nbsp;
+[Next](https://github.com/siekmanj/2d-path-planning/wiki/Step-6)
