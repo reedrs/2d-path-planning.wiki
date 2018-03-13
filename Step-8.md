@@ -22,3 +22,6 @@ Output
 ## Idea
 This function takes in the thrusts and then retrieves how much power is being used based on the different thrust and velocity values using the `interp2` function in matlab. This data will need to be experimentally obtained. For now it is just a 1:1 ratio between thrust and power yielding a plot like below:
 ![power vs time](https://github.com/siekmanj/2d-path-planning/blob/master/Matlab%20Trajectory%20Generation/Images/Trajectory%20Planning%20Images/Power.png?raw=true)
+<br />
+[Prev](https://github.com/siekmanj/2d-path-planning/wiki/Step-7)&nbsp;&nbsp;&nbsp;
+[Next](https://github.com/siekmanj/2d-path-planning/wiki/Step-9)
