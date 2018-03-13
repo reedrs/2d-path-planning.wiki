@@ -13,7 +13,7 @@ Output:
   * `energyUsed`: This is the total approximated energy to fly the course
 
 ## Idea
-By definition the following is true: 
+By definition the following is true: <br/>
 ![Integrate power](http://latex.codecogs.com/gif.latex?%5Cint%20P%28t%29dt%20%3D%20E%28t%29)
 <br />
 Thus, after performing this integration numerically with `trapz` in matlab, the total energy required to fly the path is yielded.
