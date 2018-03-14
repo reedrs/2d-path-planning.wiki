@@ -9,3 +9,5 @@ Next, the algorithm looks from the start of the path for the first intersection 
 Then, the segment is stretched outward from the center of the obstacle from the control point until the control point is outside of the obstacle by a buffer margin as pictured below: <br />
 ![Rubber image 3](https://github.com/siekmanj/2d-path-planning/blob/master/Documentation%20Images/RubberPath/RubberImage3.png)<br />
 ![Rubber image 4](https://github.com/siekmanj/2d-path-planning/blob/master/Documentation%20Images/RubberPath/RubberImage4.png)<br />
+This process is then repeated for each segment created until there are no longer any intersections and the final path is then saved.<br /><br /><br />
+[Home](https://github.com/siekmanj/2d-path-planning/wiki/Home)
