@@ -4,5 +4,5 @@ We are designing an autonomous motion system for the AUVSI SUAS Challenge. This 
 ## Path Planning
 During development of the path planning system, we experimented with a number of different algorithms. Below are some of the path planning algorithms:
 
-* Rubber Band Method
+* [Rubber Band Method](https://github.com/siekmanj/2d-path-planning/wiki/Rubber-Band-Method)
 * [Path Energy Evaluation](https://github.com/siekmanj/2d-path-planning/wiki/Energy-of-Flight-Path)
