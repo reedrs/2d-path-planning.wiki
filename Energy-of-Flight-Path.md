@@ -1,4 +1,5 @@
 # Energy of Flight Path
+[Home](https://github.com/siekmanj/2d-path-planning/wiki/Home)
 ## Overview
 As we hope to maximize the flight that we are able to achieve on a single battery, the goal of the Energy of flight path system is to develop a way to quantify the energy that would be needed to fly a given calculated path in order to quantitatively compare different path planning algorithms. This is done by first adding a time value to each of the planned path points using an inverse kinematics approach from the flight characteristics of the drone to create a trajectory including the velocity of the drone at each point in time. Then, to calculate the energy, the thrust needed at each point in time is converted to the power draw as a function of time, and is then integrated over the flight time interval to yield the overall energy used in flying the given path. 
 
